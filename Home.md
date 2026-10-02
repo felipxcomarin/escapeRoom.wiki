@@ -90,6 +90,34 @@ Main Features
 
 ### 🏗️General structure Level 2
 
+```text
+escaperoom/
+└── frontend/
+    └── lib/
+        ├── screens/
+        │   └── level_select_screen.dart           
+        └── levels/
+            └── level_02/
+                ├── models/                        
+                │   └── level_02_state.dart
+                ├── logic/                         
+                │   ├── puzzle_1_logic.dart
+                │   ├── puzzle_2_logic.dart
+                │   └── puzzle_3_logic.dart
+                ├── screens/                       
+                │   ├── level_02_screen.dart
+                │   ├── puzzle_1_screen.dart
+                │   ├── puzzle_2_screen.dart
+                │   ├── puzzle_3_screen.dart
+                │   ├── level_3_transition_screen.dart
+                │   └── victory_screen.dart
+                └── widgets/                       
+                    ├── condition_row.dart
+                    ├── door_card.dart
+                    ├── keypad.dart
+                    ├── level2_window.dart
+                    └── pixel_ui.dart
+```
 
 
 ### ⚡ Development Workflow
