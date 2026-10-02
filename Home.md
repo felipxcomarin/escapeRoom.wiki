@@ -88,6 +88,10 @@ Main Features
 | **Level Reward Screen (Key Obtained)** | **Level 3 Summary / Transition Screen** |
 | ![Level Reward Screen (Key Obtained)](https://github.com/user-attachments/assets/25d99d3a-5d8b-4ed2-a38a-c105b90685a9) | ![Level 3 Summary / Transition Screen](https://github.com/user-attachments/assets/9813be28-457b-4645-b22e-41f90bd04268) |
 
+### 🏗️General structure Level 2
+
+
+
 ### ⚡ Development Workflow
 The team implements an agile framework to organize and track project deliveries:
 
